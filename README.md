@@ -1,59 +1,133 @@
-<div align="center">
-
-# Hi there, I'm Muhammad Sultan Hafidz Herawan 👋
-### Software Engineer & Tech Enthusiast
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/_sultan.hafidz_)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:sultan.hafidz@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/E6nola)
+<h1 align="center"> <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="34" alt="cool"/> Hey! Nice to see you </h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=E6nola&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=E6nola&color=0e75b6&style=flat-square" alt="Profile Views"/>
+  <a href="https://github.com/E6nola?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/E6nola?color=4C1&logo=github&style=flat-square"></a>
+  <a href="https://github.com/E6nola/E6nola" target="_blank"><img alt="Profile update" src="https://img.shields.io/github/last-commit/E6nola/E6nola?label=Profile%20update&style=flat-square"></a>
+  <a href="https://e6nola.github.io/portfolio/" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Live_Site-16587B?style=flat-square&logo=googlechrome&logoColor=white"></a>
 </p>
 
----
+<h3 align="center">
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="22" alt="wave"/> Hi, I'm Sultan Herawan! Information Systems Undergraduate — Data Analytics, Systems Analysis &amp; Web Engineering
+</h3>
 
-</div>
-
-### 🚀 About Me
-- 🎓 Undergraduate Student in **Informatics Engineering** based in Semarang / Kudus, Indonesia.
-- 💻 Passionate about **Automation, Fullstack Engineering, AI Agents & Cloud Architecture**.
-- 🛠️ Currently building custom agentic workflows, autonomous bot integrations, and productivity tooling.
-- 💬 Ask me about **Python, Automation, APIs, and Linux/Windows Systems**.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<p align="left">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <br>
-  <!-- Frameworks & DB -->
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<p align="center">
+  <a href="https://github.com/E6nola" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-@E6nola-181717?style=flat-square&logo=GitHub&logoColor=white"></a>
+  <a href="https://e6nola.github.io/portfolio/" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/-e6nola.github.io%2Fportfolio-16587B?style=flat-square&logo=Readthedocs&logoColor=white"></a>
+  <a href="https://www.instagram.com/_sultan.hafidz_" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/-@_sultan.hafidz_-E4405F?style=flat-square&logo=Instagram&logoColor=white"></a>
+  <a href="mailto:sultan.hafidz@gmail.com" target="_blank"><img alt="Gmail" src="https://img.shields.io/badge/-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white"></a>
+  <a href="https://github.com/E6nola?tab=repositories" target="_blank"><img alt="UDINUS" src="https://img.shields.io/badge/-UDINUS%20Semarang%20(%20S1%20SI%20)-0D47A1?style=flat-square"></a>
 </p>
 
----
+<table align="right">
+  <tr><td><img src="assets/globe.svg" width="20" alt="Languages"> <b>Languages</b></td></tr>
+  <tr><td><a href="https://e6nola.github.io/portfolio/"><img src="assets/flag-id.svg" height="14" alt="ID"> Indonesian ★★★</a></td></tr>
+  <tr><td><a href="https://e6nola.github.io/portfolio/"><img src="assets/flag-en.svg" height="14" alt="EN"> English ★★★</a></td></tr>
+  <tr><td><a href="https://github.com/E6nola"><img src="assets/flag-jv.svg" height="14" alt="JV"> Javanese ★★★</a></td></tr>
+</table>
 
-### 📊 GitHub Stats
+##### NOW
+- 🛠️ Currently building **live interactive Information Systems tools**, SQL/ERP simulators, and full-stack **PHP 8 MVC & Python automation pipelines**
+
+#### BIO
+
+- 🎓 Undergraduate Student in **S1 Information Systems** at **Universitas Dian Nuswantoro (UDINUS), Semarang**
+- 🔭 Area of interest is in <img src="https://img.shields.io/badge/Data_Analytics_%26_BI-007ACC?style=flat-square" alt="Data Analytics & BI"/> and <img src="https://img.shields.io/badge/Systems_Analysis_%26_QA-B91C1C?style=flat-square" alt="Systems Analysis & QA"/>
+- 🎯 Specifically focused on turning messy operational spreadsheets & datasets (`541,909` retail records audited) into structured **ERP, Accounting IS & BI systems**
+- 🌱 Deepening governance & security expertise in <img src="https://img.shields.io/badge/ISO%2FIEC_27001-6D28D9?style=flat-square" alt="ISO 27001"/> and <img src="https://img.shields.io/badge/ITIL_v4_%26_ITSM-0F766E?style=flat-square" alt="ITIL v4"/>
+- 🤝 Looking to collaborate on *Open Source & Applied IS Projects* on <img src="https://img.shields.io/badge/Enterprise_Web_%26_Analytics-2563EB?style=flat-square" alt="Enterprise Web & Analytics"/>
+- 💬 Ask me about <img src="https://img.shields.io/badge/Python_%26_SQL-D97706?style=flat-square" alt="Python & SQL"/> <img src="https://img.shields.io/badge/PHP_8_MVC-777BB4?style=flat-square" alt="PHP 8 MVC"/> and <img src="https://img.shields.io/badge/BPMN_%2F_UML_%2F_DFD-374151?style=flat-square" alt="BPMN UML DFD"/>
+- 📫 Reach me: <a href="mailto:sultan.hafidz@gmail.com" target="_blank"><img alt="Gmail" src="https://img.shields.io/badge/-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white"></a>
+
+<p align="center">
+  <a href="https://github.com/E6nola?tab=repositories" target="_blank"><img alt="Repositories" src="https://img.shields.io/badge/-Repositories-000000?style=flat-square&logo=GitHub&logoColor=white"></a>
+  <a href="https://github.com/E6nola/rfm-customer-segmentation-studio" target="_blank"><img alt="Python" src="https://img.shields.io/badge/Python-FFD43B?style=flat-square&logo=python&logoColor=darkgreen"></a>
+  <a href="https://github.com/E6nola/rfm-customer-segmentation-studio" target="_blank"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-2C2D72?style=flat-square&logo=pandas&logoColor=white"></a>
+  <a href="https://github.com/E6nola/rfm-customer-segmentation-studio" target="_blank"><img alt="NumPy" src="https://img.shields.io/badge/NumPy-777BB4?style=flat-square&logo=numpy&logoColor=white"></a>
+  <a href="https://github.com/E6nola/rfm-customer-segmentation-studio" target="_blank"><img alt="Scikit-Learn" src="https://img.shields.io/badge/scikit__learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"></a>
+  <a href="https://github.com/E6nola/sql-query-sandbox-si" target="_blank"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"></a>
+  <a href="https://github.com/E6nola/sql-query-sandbox-si" target="_blank"><img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"></a>
+  <a href="https://github.com/E6nola/perpustakaan-mvc-php" target="_blank"><img alt="PHP" src="https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&logo=php&logoColor=white"></a>
+  <a href="https://github.com/E6nola/kursrupiah-live" target="_blank"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"></a>
+  <a href="https://github.com/E6nola/portal-berita-multimedia" target="_blank"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"></a>
+  <a href="https://github.com/E6nola/landing-page-produk-mouse" target="_blank"><img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"></a>
+  <a href="https://github.com/E6nola/DinusRealm" target="_blank"><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"></a>
+  <a href="https://github.com/E6nola?tab=repositories" target="_blank"><img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"></a>
+  <a href="https://github.com/E6nola?tab=repositories" target="_blank"><img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"></a>
+</p>
+
+<details>
+<summary><samp>&#9776;</samp> Click for Live Information Systems Demos — 22 Web Apps <i>(click to expand) 🔗</i></summary>
+<br>
+
+📊 **Data Analytics, SQL & Venture Finance**
+
+| No | Project | Live Demo | Domain |
+|----|---------|-----------|--------|
+| 01 | [RFM Customer Segmentation & K-Means Studio](https://github.com/E6nola/rfm-customer-segmentation-studio) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/rfm-customer-segmentation-studio/) | Data Mining & RFM |
+| 02 | [Interactive SQL Query Sandbox & 1NF–3NF Workbench](https://github.com/E6nola/sql-query-sandbox-si) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/sql-query-sandbox-si/) | RDBMS & Normalization |
+| 03 | [Venture BEP, Unit Economics & 12M P&L Planner](https://github.com/E6nola/venture-bep-pl-planner) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/venture-bep-pl-planner/) | Financial Modeling |
+| 04 | [Executive IDR FX & Treasury Spread Monitor](https://github.com/E6nola/kursrupiah-live) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/kursrupiah-live/) | REST API & Treasury |
+
+<br>
+
+🏛️ **Enterprise ERP, Governance, QA, Accounting & ITSM**
+
+| No | Project | Live Demo | Domain |
+|----|---------|-----------|--------|
+| 05 | [Custom Order ERP & MRP-to-Ledger Simulator](https://github.com/E6nola/erp-mrp-order-simulator) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/erp-mrp-order-simulator/) | Enterprise ERP / BOM |
+| 06 | [ISO/IEC 27001:2022 Annex A Audit & Risk Hub](https://github.com/E6nola/iso27001-audit-checklist-hub) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/iso27001-audit-checklist-hub/) | Security Governance |
+| 07 | [Black-Box EP/BVA & McCabe Complexity Workbench](https://github.com/E6nola/qa-test-matrix-workbench) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/qa-test-matrix-workbench/) | Software QA & V(G) |
+| 08 | [Accounting IS: General Ledger, Trial Balance & Neraca](https://github.com/E6nola/accounting-ledger-neraca-si) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/accounting-ledger-neraca-si/) | Accounting IS |
+| 09 | [ITIL v4 Service Desk, SLA & Change Portal](https://github.com/E6nola/it-service-desk-itsm-board) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/it-service-desk-itsm-board/) | ITSM & SLA Operations |
+| 10 | [As-Is vs To-Be & Ishikawa 6M Fishbone Studio](https://github.com/E6nola/process-kpi-fishbone-mapper) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/process-kpi-fishbone-mapper/) | BPM & Root-Cause |
+
+<br>
+
+🌐 **Full-Stack PHP MVC, Retail POS & Web Applications**
+
+| No | Project | Live Demo | Domain |
+|----|---------|-----------|--------|
+| 11 | [UMKM Point-of-Sale & FIFO Inventory Hub](https://github.com/E6nola/umkm-pos-inventory-hub) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/umkm-pos-inventory-hub/) | Retail POS & FIFO |
+| 12 | [Library Circulation System (PHP 8 MVC)](https://github.com/E6nola/perpustakaan-mvc-php) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/perpustakaan-mvc-php/) | PHP 8 MVC |
+| 13 | [Student Directory Live Search & Export](https://github.com/E6nola/mahasiswa-crud-livesearch) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/mahasiswa-crud-livesearch/) | PHP + AJAX + Export |
+| 14 | [Office Asset Inventory & Valuation Dashboard](https://github.com/E6nola/inventaris-atk-php) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/inventaris-atk-php/) | PHP PDO Inventory |
+| 15 | [Warehouse Stock & SKU Assets CRUD](https://github.com/E6nola/crud-inventaris-dasar) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/crud-inventaris-dasar/) | Warehouse CRUD |
+| 16 | [Academic Task & Deadline Kanban Tracker](https://github.com/E6nola/manajemen-tugas-kuliah) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/manajemen-tugas-kuliah/) | Kanban Workflow |
+| 17 | [Multi-Courier Volumetric Shipping Estimator](https://github.com/E6nola/cek-ongkir-rajaongkir) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/cek-ongkir-rajaongkir/) | Logistics REST API |
+| 18 | [Social Aid Distribution & Transparency Portal](https://github.com/E6nola/portal-bansos-sembako) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/portal-bansos-sembako/) | Civic Transparency |
+| 19 | [Campus & Tech Multimedia Newsroom](https://github.com/E6nola/portal-berita-multimedia) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/portal-berita-multimedia/) | Editorial Web Grid |
+| 20 | [Studio Audio Hardware Catalog & Comparator](https://github.com/E6nola/katalog-audio-hardware) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/katalog-audio-hardware/) | Product Comparator |
+| 21 | [Pulsar X2H Showcase & Grip Ergonomics Tool](https://github.com/E6nola/landing-page-produk-mouse) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/landing-page-produk-mouse/) | Hardware Showcase |
+| 22 | [Artisan Kebab Catalog & WhatsApp Checkout](https://github.com/E6nola/katalog-kuliner-kebab) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-16587B?style=flat-square)](https://e6nola.github.io/katalog-kuliner-kebab/) | UMKM Storefront |
+
+</details>
+
+<details>
+<summary><samp>&#9776;</samp> Click for Verified Coursera Specializations — 8 Specializations / 64 Credentials <i>(click to expand) 🎓</i></summary>
+<br>
+
+📜 **Professional Certificates & Specializations (Completed October 2026)**
+
+| No | Specialization | Verification | Issuer |
+|----|----------------|--------------|--------|
+| 01 | [*IBM Business Intelligence (BI) Analyst Professional Certificate*](https://www.coursera.org/account/accomplishments/specialization/7X2MGDIOXVT2) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/7X2MGDIOXVT2) | **IBM · SkillUp** |
+| 02 | [*Applied Data Science Specialization*](https://www.coursera.org/account/accomplishments/specialization/GOIOZRLKP4OJ) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/GOIOZRLKP4OJ) | **IBM** |
+| 03 | [*Google Data Analytics Professional Certificate*](https://www.coursera.org/account/accomplishments/specialization/U385LP27KU2J) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/U385LP27KU2J) | **Google** |
+| 04 | [*Data Mining Specialization*](https://www.coursera.org/account/accomplishments/specialization/0LZVXCBNAD1B) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/0LZVXCBNAD1B) | **University of Illinois Urbana-Champaign** |
+| 05 | [*Enterprise Data Integration, Governance and Architecture*](https://www.coursera.org/account/accomplishments/specialization/1VFNQXVD057R) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/1VFNQXVD057R) | **SkillUp** |
+| 06 | [*CISA: Certified Information Systems Auditor Specialization*](https://www.coursera.org/account/accomplishments/specialization/1Q4Q9UW3MP6U) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/1Q4Q9UW3MP6U) | **Packt** |
+| 07 | [*Certified Information Systems Security Professional (CISSP)*](https://www.coursera.org/account/accomplishments/specialization/UNOF3GNI1BRN) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/UNOF3GNI1BRN) | **Infosec** |
+| 08 | [*Google Digital Marketing & E-commerce Professional Certificate*](https://www.coursera.org/account/accomplishments/specialization/07JPZ5Y6H259) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/07JPZ5Y6H259) | **Google** |
+
+</details>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=E6nola&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=E6nola&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</div>
-
-<div align="center" style="margin-top: 10px;">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=E6nola&theme=tokyonight&hide_border=true" width="97%" />
-</div>
-
----
-
-<div align="center">
-  <p><i>"The best code is the code that works reliably in the background."</i></p>
+  <h3> Connect with me <img src="https://raw.githubusercontent.com/milaan9/milaan9/main/Handshake.gif" width="46" alt="connect"/></h3>
+  <p align="center">
+    <a href="https://e6nola.github.io/portfolio/" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-e6nola.github.io-16587B?style=flat-square&logo=googlechrome&logoColor=white"></a>
+    <a href="https://www.instagram.com/_sultan.hafidz_" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@__sultan.hafidz__-E4405F?style=flat-square&logo=instagram&logoColor=white"></a>
+    <a href="mailto:sultan.hafidz@gmail.com" target="_blank"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=gmail&logoColor=white"></a>
+    <a href="https://github.com/E6nola?tab=repositories" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-33_Public_Repos-181717?style=flat-square&logo=github&logoColor=white"></a>
+  </p>
 </div>
