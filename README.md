@@ -1,24 +1,24 @@
 <h1 align="center">Hi, I'm Sultan Herawan</h1>
 
 <p align="center">
-  <a href="https://e6nola.github.io/"><img alt="Open Live Portfolio" src="https://img.shields.io/badge/OPEN_LIVE_PORTFOLIO-e6nola.github.io-111111?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://e6nola.github.io/portfolio/"><img alt="Open Live Portfolio" src="https://img.shields.io/badge/OPEN_LIVE_PORTFOLIO-e6nola.github.io%2Fportfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="https://e6nola.github.io/"><strong>Live Portfolio (e6nola.github.io)</strong></a>
+  <a href="https://e6nola.github.io/portfolio/"><strong>Live Portfolio (e6nola.github.io/portfolio)</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://e6nola.github.io/#work">Case Studies</a>
+  <a href="https://e6nola.github.io/portfolio/#work">Case Studies</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://e6nola.github.io/gallery/">Live Gallery</a>
+  <a href="https://e6nola.github.io/portfolio/gallery/">Live Gallery</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://e6nola.github.io/about/">About &amp; CV</a>
+  <a href="https://e6nola.github.io/portfolio/about/">About &amp; CV</a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=E6nola&color=2563A6&style=flat-square" alt="Profile Views"/>
   <a href="https://github.com/E6nola?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/E6nola?color=108371&logo=github&style=flat-square"></a>
   <a href="https://github.com/E6nola/E6nola"><img alt="Profile update" src="https://img.shields.io/github/last-commit/E6nola/E6nola?color=7653A6&label=Profile%20update&style=flat-square"></a>
-  <a href="https://e6nola.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Live_Site-111111?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://e6nola.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Live_Site-111111?style=flat-square&logo=googlechrome&logoColor=white"></a>
 </p>
 
 <h3 align="center">
@@ -26,24 +26,24 @@
 </h3>
 
 <p align="center">
-  <a href="https://e6nola.github.io/"><img alt="Live Portfolio" src="https://img.shields.io/badge/-e6nola.github.io-111111?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://e6nola.github.io/portfolio/"><img alt="Live Portfolio" src="https://img.shields.io/badge/-e6nola.github.io%2Fportfolio-111111?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/muhammad-sultan-hafidz-herawan/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/E6nola"><img alt="GitHub" src="https://img.shields.io/badge/-@E6nola-181717?style=flat-square&logo=GitHub&logoColor=white"></a>
   <a href="https://www.instagram.com/_sultan.hafidz_"><img alt="Instagram" src="https://img.shields.io/badge/-@__sultan.hafidz__-E4405F?style=flat-square&logo=Instagram&logoColor=white"></a>
   <a href="mailto:sultan.hafidz@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white"></a>
-  <a href="https://e6nola.github.io/about/"><img alt="UDINUS" src="https://img.shields.io/badge/-UDINUS%20Semarang%20(%20S1%20SI%20·%20FTC%20)-0D47A1?style=flat-square"></a>
+  <a href="https://e6nola.github.io/portfolio/about/"><img alt="UDINUS" src="https://img.shields.io/badge/-UDINUS%20Semarang%20(%20S1%20SI%20·%20FTC%20)-0D47A1?style=flat-square"></a>
 </p>
 
 <table align="right">
   <tr><td><img src="assets/globe.svg" width="20" alt="Languages"> <b>Languages</b></td></tr>
-  <tr><td><a href="https://e6nola.github.io/"><img src="assets/flag-id.svg" height="14" alt="ID"> Indonesian ★★★</a></td></tr>
-  <tr><td><a href="https://e6nola.github.io/"><img src="assets/flag-en.svg" height="14" alt="EN"> English ★★★</a></td></tr>
+  <tr><td><a href="https://e6nola.github.io/portfolio/"><img src="assets/flag-id.svg" height="14" alt="ID"> Indonesian ★★★</a></td></tr>
+  <tr><td><a href="https://e6nola.github.io/portfolio/"><img src="assets/flag-en.svg" height="14" alt="EN"> English ★★★</a></td></tr>
   <tr><td><a href="https://github.com/E6nola"><img src="assets/flag-jv.svg" height="14" alt="JV"> Javanese ★★★</a></td></tr>
 </table>
 
 #### NOW
 - I build **interactive information systems**, SQL and ERP simulators, **PHP 8 MVC applications**, **Rust native tools**, and **Python automation pipelines**.
-- Explore the full interactive portfolio, live case studies, and downloadable CV directly at **[e6nola.github.io](https://e6nola.github.io/)**.
+- Explore the full interactive portfolio, live case studies, and downloadable CV directly at **[e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)**.
 
 #### BIO
 
@@ -142,7 +142,7 @@
 <div align="center">
   <h3>Connect with me</h3>
   <p align="center">
-    <a href="https://e6nola.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-e6nola.github.io-111111?style=flat-square&logo=googlechrome&logoColor=white"></a>
+    <a href="https://e6nola.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-e6nola.github.io%2Fportfolio-111111?style=flat-square&logo=googlechrome&logoColor=white"></a>
     <a href="https://www.linkedin.com/in/muhammad-sultan-hafidz-herawan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Sultan_Herawan-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
     <a href="https://www.instagram.com/_sultan.hafidz_"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@__sultan.hafidz__-E4405F?style=flat-square&logo=instagram&logoColor=white"></a>
     <a href="mailto:sultan.hafidz@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=gmail&logoColor=white"></a>
