@@ -52,7 +52,6 @@
 | No | System / Case Study | Repository | Focus |
 |----|---------------------|------------|-------|
 | 01 | [Local Multi-Agent AI Workspace (`9/9` parity, `50` shared skills)](https://github.com/E6nola/ai-agent-bridge-showcase) | [![Repo](https://img.shields.io/badge/GitHub-Showcase-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/ai-agent-bridge-showcase) | Rule Sync &amp; OS Junctions |
-| 02 | [Rule, Model &amp; Security Audit (pre-publish `pii-check`)](https://github.com/E6nola/ai-agent-bridge-showcase/blob/main/case-studies/rule-and-model-audit.md) | [![Case Study](https://img.shields.io/badge/Read-Case_Study-111111?style=flat-square)](https://github.com/E6nola/ai-agent-bridge-showcase/blob/main/case-studies/rule-and-model-audit.md) | Audits &amp; Least Privilege |
 
 </details>
 
@@ -160,4 +159,5 @@
     <a href="https://github.com/E6nola?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Public_Repos-181717?style=flat-square&logo=github&logoColor=white"></a>
   </p>
 </div>
+
 
