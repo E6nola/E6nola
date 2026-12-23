@@ -53,6 +53,7 @@
 |----|---------------------|------------|-------|
 | 01 | [Local Multi-Agent AI Workspace (`9/9` parity, `50` shared skills)](https://github.com/E6nola/ai-agent-bridge-showcase) | [![Repo](https://img.shields.io/badge/GitHub-Showcase-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/ai-agent-bridge-showcase) | Rule Sync &amp; OS Junctions |
 | 02 | [Auto-Skill Router (Zero-dependency `SKILL.md` auto-trigger CLI)](https://github.com/E6nola/auto-skill-router) | [![Repo](https://img.shields.io/badge/GitHub-Toolkit-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/auto-skill-router) | Auto-Routing &amp; Audits |
+| 03 | [Skillmaker (Interview-first `SKILL.md` designer skill)](https://github.com/E6nola/skillmaker) | [![Repo](https://img.shields.io/badge/GitHub-Skill-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/skillmaker) | Grill-First Spec Design |
 
 </details>
 
