@@ -54,6 +54,7 @@
 | 01 | [Agent Bridge (shared rules &amp; 50 skills across 9 desktop agents)](https://github.com/E6nola/ai-agent-bridge-showcase) | [![Repo](https://img.shields.io/badge/GitHub-Showcase-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/ai-agent-bridge-showcase) | Rule Sync &amp; OS Junctions |
 | 02 | [Auto-Skill Router (auto-picks the right `SKILL.md` without tagging it)](https://github.com/E6nola/auto-skill-router) | [![Repo](https://img.shields.io/badge/GitHub-Toolkit-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/auto-skill-router) | Auto-Trigger CLI |
 | 03 | [Skillmaker (grills rough ideas into clean `SKILL.md` specs)](https://github.com/E6nola/skillmaker) | [![Repo](https://img.shields.io/badge/GitHub-Skill-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/skillmaker) | Interview-First Design |
+| 04 | [Native Launcher (Switch 2 HOME UI for native PC ports, Rust + WebView2)](https://github.com/E6nola/native-launcher) | [![Repo](https://img.shields.io/badge/GitHub-Release-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/native-launcher) | Desktop Launcher |
 
 </details>
 
