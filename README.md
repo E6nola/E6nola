@@ -36,9 +36,9 @@
 
 <table align="right">
   <tr><td><img src="assets/globe.svg" width="20" alt="Languages"> <b>Languages</b></td></tr>
-  <tr><td><a href="https://e6nola.github.io/portfolio/"><img src="assets/flag-id.svg" height="14" alt="ID"> Indonesian â˜…â˜…â˜…</a></td></tr>
-  <tr><td><a href="https://e6nola.github.io/portfolio/"><img src="assets/flag-en.svg" height="14" alt="EN"> English â˜…â˜…â˜…</a></td></tr>
-  <tr><td><a href="https://github.com/E6nola"><img src="assets/flag-jv.svg" height="14" alt="JV"> Javanese â˜…â˜…â˜…</a></td></tr>
+  <tr><td><img src="assets/flag-id.svg" height="14" alt="ID"> Indonesian &middot; Native</td></tr>
+  <tr><td><img src="assets/flag-en.svg" height="14" alt="EN"> English &middot; Professional</td></tr>
+  <tr><td><img src="assets/flag-jv.svg" height="14" alt="JV"> Javanese &middot; Native</td></tr>
 </table>
 
 #### NOW
