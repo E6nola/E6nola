@@ -31,7 +31,7 @@
   <a href="https://github.com/E6nola"><img alt="GitHub" src="https://img.shields.io/badge/-@E6nola-181717?style=flat-square&logo=GitHub&logoColor=white"></a>
   <a href="https://www.instagram.com/_sultan.hafidz_"><img alt="Instagram" src="https://img.shields.io/badge/-@__sultan.hafidz__-E4405F?style=flat-square&logo=Instagram&logoColor=white"></a>
   <a href="mailto:sultan.hafidz@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white"></a>
-  <a href="https://e6nola.github.io/portfolio/about/"><img alt="UDINUS" src="https://img.shields.io/badge/-UDINUS%20Semarang%20(S1%20SI%20-%20FTC)-0D47A1?style=flat-square"></a>
+  <a href="https://e6nola.github.io/portfolio/about/"><img alt="UDINUS" src="https://img.shields.io/badge/-UDINUS%20Semarang%20(S1%20SI%20--%20FTC)-0D47A1?style=flat-square"></a>
 </p>
 
 <table align="right">
