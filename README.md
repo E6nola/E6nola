@@ -1,4 +1,4 @@
-﻿<h1 align="center">Hi, I'm Sultan Herawan</h1>
+<h1 align="center">Hi, I'm Sultan Herawan</h1>
 
 <p align="center">
   <a href="https://e6nola.github.io/portfolio/"><img alt="Open Live Portfolio" src="https://img.shields.io/badge/OPEN_LIVE_PORTFOLIO-e6nola.github.io%2Fportfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
@@ -31,7 +31,7 @@
   <a href="https://github.com/E6nola"><img alt="GitHub" src="https://img.shields.io/badge/-@E6nola-181717?style=flat-square&logo=GitHub&logoColor=white"></a>
   <a href="https://www.instagram.com/_sultan.hafidz_"><img alt="Instagram" src="https://img.shields.io/badge/-@__sultan.hafidz__-E4405F?style=flat-square&logo=Instagram&logoColor=white"></a>
   <a href="mailto:sultan.hafidz@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white"></a>
-  <a href="https://e6nola.github.io/portfolio/about/"><img alt="UDINUS" src="https://img.shields.io/badge/-UDINUS%20Semarang%20(%20S1%20SI%20Â·%20FTC%20)-0D47A1?style=flat-square"></a>
+  <a href="https://e6nola.github.io/portfolio/about/"><img alt="UDINUS" src="https://img.shields.io/badge/-UDINUS%20Semarang%20(S1%20SI%20-%20FTC)-0D47A1?style=flat-square"></a>
 </p>
 
 <table align="right">
@@ -42,8 +42,8 @@
 </table>
 
 #### NOW
-- I build **interactive information systems**, SQL and ERP simulators, **PHP 8 MVC applications**, **Rust native tools**, and **Python automation pipelines**.
-- Explore the full interactive portfolio, live case studies, and downloadable CV directly at **[e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)**.
+- Building **ERP, SQL, and accounting simulators**, **PHP 8 web apps**, **Rust desktop tools**, and **Python scripts** that actually get used.
+- Full portfolio, case studies, and CV are live at **[e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)**.
 
 <details>
 <summary><strong>What I Do</strong></summary>
@@ -51,9 +51,9 @@
 
 | No | System / Case Study | Repository | Focus |
 |----|---------------------|------------|-------|
-| 01 | [Local Multi-Agent AI Workspace (`9/9` parity, `50` shared skills)](https://github.com/E6nola/ai-agent-bridge-showcase) | [![Repo](https://img.shields.io/badge/GitHub-Showcase-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/ai-agent-bridge-showcase) | Rule Sync &amp; OS Junctions |
-| 02 | [Auto-Skill Router (Zero-dependency `SKILL.md` auto-trigger CLI)](https://github.com/E6nola/auto-skill-router) | [![Repo](https://img.shields.io/badge/GitHub-Toolkit-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/auto-skill-router) | Auto-Routing &amp; Audits |
-| 03 | [Skillmaker (Interview-first `SKILL.md` designer skill)](https://github.com/E6nola/skillmaker) | [![Repo](https://img.shields.io/badge/GitHub-Skill-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/skillmaker) | Grill-First Spec Design |
+| 01 | [Agent Bridge (shared rules &amp; 50 skills across 9 desktop agents)](https://github.com/E6nola/ai-agent-bridge-showcase) | [![Repo](https://img.shields.io/badge/GitHub-Showcase-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/ai-agent-bridge-showcase) | Rule Sync &amp; OS Junctions |
+| 02 | [Auto-Skill Router (auto-picks the right `SKILL.md` without tagging it)](https://github.com/E6nola/auto-skill-router) | [![Repo](https://img.shields.io/badge/GitHub-Toolkit-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/auto-skill-router) | Auto-Trigger CLI |
+| 03 | [Skillmaker (grills rough ideas into clean `SKILL.md` specs)](https://github.com/E6nola/skillmaker) | [![Repo](https://img.shields.io/badge/GitHub-Skill-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/skillmaker) | Interview-First Design |
 
 </details>
 
@@ -61,9 +61,9 @@
 
 - I study **S1 Information Systems** at **Fakultas Teknologi Cerdas (FTC), Universitas Dian Nuswantoro (UDINUS), Semarang**.
 - I focus on <img src="https://img.shields.io/badge/Data_Analytics_%26_BI-007ACC?style=flat-square" alt="Data Analytics & BI"/> and <img src="https://img.shields.io/badge/Systems_Analysis_%26_QA-B91C1C?style=flat-square" alt="Systems Analysis & QA"/>
-- I turn operational spreadsheets into **ERP, accounting, and BI systems**. For a retail analysis, I audited `541,909` transaction records across 38 markets.
+- I like turning messy spreadsheets into working **ERP, accounting, and BI tools**. One retail analysis project audited `541,909` rows across 38 markets.
 - I study IT governance and security through <img src="https://img.shields.io/badge/ISO%2FIEC_27001-6D28D9?style=flat-square" alt="ISO 27001"/> and <img src="https://img.shields.io/badge/ITIL_v4_%26_ITSM-0F766E?style=flat-square" alt="ITIL v4"/>
-- Open for **Kerja Praktik (Feb-Mar 2027)** and technical internships across Information Systems, Data/BI Analytics, Web Engineering, IT Audit, and QA.
+- Open for **Kerja Praktik (Feb-Mar 2027)** and internships in Information Systems, Data/BI, Web Dev, IT Audit, or QA.
 - Ask me about <img src="https://img.shields.io/badge/Python_%26_SQL-D97706?style=flat-square" alt="Python & SQL"/> <img src="https://img.shields.io/badge/PHP_8_MVC-777BB4?style=flat-square" alt="PHP 8 MVC"/> <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/> and <img src="https://img.shields.io/badge/BPMN_%2F_UML_%2F_DFD-374151?style=flat-square" alt="BPMN UML DFD"/>
 - Reach me: <a href="mailto:sultan.hafidz@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white"></a>
 
@@ -86,7 +86,7 @@
 </p>
 
 <details>
-<summary><strong>Live Information Systems Demos Â· 22 Web Apps</strong></summary>
+<summary><strong>Live Web Apps (22 Projects)</strong></summary>
 <br>
 
 **Data Analytics, SQL & Venture Finance**
@@ -133,14 +133,14 @@
 </details>
 
 <details>
-<summary><strong>Coursera Â· 8 Professional Certificates &amp; Specializations Â· 64 Verified Certificates</strong></summary>
+<summary><strong>Coursera Certificates (8 Specializations, 64 Courses)</strong></summary>
 <br>
 
 **Professional Certificates & Specializations (Completed October 2026)**
 
 | No | Specialization | Verification | Issuer |
 |----|----------------|--------------|--------|
-| 01 | [*IBM Business Intelligence (BI) Analyst Professional Certificate*](https://www.coursera.org/account/accomplishments/specialization/7X2MGDIOXVT2) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/7X2MGDIOXVT2) | **IBM Â· SkillUp** |
+| 01 | [*IBM Business Intelligence (BI) Analyst Professional Certificate*](https://www.coursera.org/account/accomplishments/specialization/7X2MGDIOXVT2) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/7X2MGDIOXVT2) | **IBM &amp; SkillUp** |
 | 02 | [*Applied Data Science Specialization*](https://www.coursera.org/account/accomplishments/specialization/GOIOZRLKP4OJ) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/GOIOZRLKP4OJ) | **IBM** |
 | 03 | [*Google Data Analytics Professional Certificate*](https://www.coursera.org/account/accomplishments/specialization/U385LP27KU2J) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/U385LP27KU2J) | **Google** |
 | 04 | [*Data Mining Specialization*](https://www.coursera.org/account/accomplishments/specialization/0LZVXCBNAD1B) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/0LZVXCBNAD1B) | **University of Illinois Urbana-Champaign** |
