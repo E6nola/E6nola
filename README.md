@@ -55,6 +55,7 @@
 | 02 | [Auto-Skill Router (auto-picks the right `SKILL.md` without tagging it)](https://github.com/E6nola/auto-skill-router) | [![Repo](https://img.shields.io/badge/GitHub-Toolkit-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/auto-skill-router) | Auto-Trigger CLI |
 | 03 | [Skillmaker (grills rough ideas into clean `SKILL.md` specs)](https://github.com/E6nola/skillmaker) | [![Repo](https://img.shields.io/badge/GitHub-Skill-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/skillmaker) | Interview-First Design |
 | 04 | [Native Launcher (Switch 2 HOME UI for native PC ports, Rust + WebView2)](https://github.com/E6nola/native-launcher) | [![Repo](https://img.shields.io/badge/GitHub-Release-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/native-launcher) | Desktop Launcher |
+| 05 | [Local Audio Transcriber (offline faster-whisper + local .gguf cleanup)](https://github.com/E6nola/local-audio-transcriber) | [![Repo](https://img.shields.io/badge/GitHub-Tool-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/local-audio-transcriber) | Offline STT &amp; LLM |
 
 </details>
 
