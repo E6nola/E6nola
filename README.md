@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sultan Herawan</h1>
+﻿<h1 align="center">Hi, I'm Sultan Herawan</h1>
 
 <p align="center">
   <a href="https://e6nola.github.io/portfolio/"><img alt="Open Live Portfolio" src="https://img.shields.io/badge/OPEN_LIVE_PORTFOLIO-e6nola.github.io%2Fportfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
@@ -31,14 +31,14 @@
   <a href="https://github.com/E6nola"><img alt="GitHub" src="https://img.shields.io/badge/-@E6nola-181717?style=flat-square&logo=GitHub&logoColor=white"></a>
   <a href="https://www.instagram.com/_sultan.hafidz_"><img alt="Instagram" src="https://img.shields.io/badge/-@__sultan.hafidz__-E4405F?style=flat-square&logo=Instagram&logoColor=white"></a>
   <a href="mailto:sultan.hafidz@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white"></a>
-  <a href="https://e6nola.github.io/portfolio/about/"><img alt="UDINUS" src="https://img.shields.io/badge/-UDINUS%20Semarang%20(%20S1%20SI%20·%20FTC%20)-0D47A1?style=flat-square"></a>
+  <a href="https://e6nola.github.io/portfolio/about/"><img alt="UDINUS" src="https://img.shields.io/badge/-UDINUS%20Semarang%20(%20S1%20SI%20Â·%20FTC%20)-0D47A1?style=flat-square"></a>
 </p>
 
 <table align="right">
   <tr><td><img src="assets/globe.svg" width="20" alt="Languages"> <b>Languages</b></td></tr>
-  <tr><td><a href="https://e6nola.github.io/portfolio/"><img src="assets/flag-id.svg" height="14" alt="ID"> Indonesian ★★★</a></td></tr>
-  <tr><td><a href="https://e6nola.github.io/portfolio/"><img src="assets/flag-en.svg" height="14" alt="EN"> English ★★★</a></td></tr>
-  <tr><td><a href="https://github.com/E6nola"><img src="assets/flag-jv.svg" height="14" alt="JV"> Javanese ★★★</a></td></tr>
+  <tr><td><a href="https://e6nola.github.io/portfolio/"><img src="assets/flag-id.svg" height="14" alt="ID"> Indonesian â˜…â˜…â˜…</a></td></tr>
+  <tr><td><a href="https://e6nola.github.io/portfolio/"><img src="assets/flag-en.svg" height="14" alt="EN"> English â˜…â˜…â˜…</a></td></tr>
+  <tr><td><a href="https://github.com/E6nola"><img src="assets/flag-jv.svg" height="14" alt="JV"> Javanese â˜…â˜…â˜…</a></td></tr>
 </table>
 
 #### NOW
@@ -46,14 +46,13 @@
 - Explore the full interactive portfolio, live case studies, and downloadable CV directly at **[e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)**.
 
 <details>
-<summary><strong>What I Do · AI Systems &amp; Automation</strong></summary>
+<summary><strong>What I Do Â· AI Systems &amp; Automation</strong></summary>
 <br>
 
 | No | System / Case Study | Repository | Focus |
 |----|---------------------|------------|-------|
 | 01 | [Local Multi-Agent AI Workspace (`9/9` parity, `50` shared skills)](https://github.com/E6nola/ai-agent-bridge-showcase) | [![Repo](https://img.shields.io/badge/GitHub-Showcase-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/ai-agent-bridge-showcase) | Rule Sync &amp; OS Junctions |
 | 02 | [Rule, Model &amp; Security Audit (pre-publish `pii-check`)](https://github.com/E6nola/ai-agent-bridge-showcase/blob/main/case-studies/rule-and-model-audit.md) | [![Case Study](https://img.shields.io/badge/Read-Case_Study-111111?style=flat-square)](https://github.com/E6nola/ai-agent-bridge-showcase/blob/main/case-studies/rule-and-model-audit.md) | Audits &amp; Least Privilege |
-| 03 | [Offline CUDA Lecture Transcription (`faster-whisper` + `Qwen3.5-4B`)](https://github.com/E6nola/ai-agent-bridge-showcase/blob/main/case-studies/local-lecture-pipeline.md) | [![Case Study](https://img.shields.io/badge/Read-Case_Study-111111?style=flat-square)](https://github.com/E6nola/ai-agent-bridge-showcase/blob/main/case-studies/local-lecture-pipeline.md) | Local LLM &amp; Pipelines |
 
 </details>
 
@@ -86,7 +85,7 @@
 </p>
 
 <details>
-<summary><strong>Live Information Systems Demos · 22 Web Apps</strong></summary>
+<summary><strong>Live Information Systems Demos Â· 22 Web Apps</strong></summary>
 <br>
 
 **Data Analytics, SQL & Venture Finance**
@@ -133,14 +132,14 @@
 </details>
 
 <details>
-<summary><strong>Coursera · 8 Professional Certificates &amp; Specializations · 64 Verified Certificates</strong></summary>
+<summary><strong>Coursera Â· 8 Professional Certificates &amp; Specializations Â· 64 Verified Certificates</strong></summary>
 <br>
 
 **Professional Certificates & Specializations (Completed October 2026)**
 
 | No | Specialization | Verification | Issuer |
 |----|----------------|--------------|--------|
-| 01 | [*IBM Business Intelligence (BI) Analyst Professional Certificate*](https://www.coursera.org/account/accomplishments/specialization/7X2MGDIOXVT2) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/7X2MGDIOXVT2) | **IBM · SkillUp** |
+| 01 | [*IBM Business Intelligence (BI) Analyst Professional Certificate*](https://www.coursera.org/account/accomplishments/specialization/7X2MGDIOXVT2) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/7X2MGDIOXVT2) | **IBM Â· SkillUp** |
 | 02 | [*Applied Data Science Specialization*](https://www.coursera.org/account/accomplishments/specialization/GOIOZRLKP4OJ) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/GOIOZRLKP4OJ) | **IBM** |
 | 03 | [*Google Data Analytics Professional Certificate*](https://www.coursera.org/account/accomplishments/specialization/U385LP27KU2J) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/U385LP27KU2J) | **Google** |
 | 04 | [*Data Mining Specialization*](https://www.coursera.org/account/accomplishments/specialization/0LZVXCBNAD1B) | [![Verify](https://img.shields.io/badge/Coursera-Verify-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/0LZVXCBNAD1B) | **University of Illinois Urbana-Champaign** |
@@ -161,3 +160,4 @@
     <a href="https://github.com/E6nola?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Public_Repos-181717?style=flat-square&logo=github&logoColor=white"></a>
   </p>
 </div>
+
