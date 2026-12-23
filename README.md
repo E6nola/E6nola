@@ -45,10 +45,17 @@
 - I build **interactive information systems**, SQL and ERP simulators, **PHP 8 MVC applications**, **Rust native tools**, and **Python automation pipelines**.
 - Explore the full interactive portfolio, live case studies, and downloadable CV directly at **[e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)**.
 
-#### AI SYSTEMS & AUTOMATION
-- **[Local Multi-Agent AI Workspace Showcase](https://github.com/E6nola/ai-agent-bridge-showcase)** — Single-source rule compiler and OS junction sync linking `49` shared skills across `9` desktop coding agents (`9/9` parity pass, zero duplicate files).
-- **Rule, Model & Security Audits** — Pre-publish PII/secret checks, live SQLite state reconciliation, and scoped permissions so agents stay predictable and verifiable.
-- **Offline Local AI Pipelines** — Lecture transcription running `faster-whisper` (CUDA) + `Qwen3.5-4B` locally on a 4 GB VRAM GPU, keeping deterministic routing outside the LLM.
+<details>
+<summary><strong>What I Do · AI Systems &amp; Automation</strong></summary>
+<br>
+
+| No | System / Case Study | Repository | Focus |
+|----|---------------------|------------|-------|
+| 01 | [Local Multi-Agent AI Workspace (`9/9` parity, `50` shared skills)](https://github.com/E6nola/ai-agent-bridge-showcase) | [![Repo](https://img.shields.io/badge/GitHub-Showcase-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/ai-agent-bridge-showcase) | Rule Sync &amp; OS Junctions |
+| 02 | [Rule, Model &amp; Security Audit (pre-publish `pii-check`)](https://github.com/E6nola/ai-agent-bridge-showcase/blob/main/case-studies/rule-and-model-audit.md) | [![Case Study](https://img.shields.io/badge/Read-Case_Study-111111?style=flat-square)](https://github.com/E6nola/ai-agent-bridge-showcase/blob/main/case-studies/rule-and-model-audit.md) | Audits &amp; Least Privilege |
+| 03 | [Offline CUDA Lecture Transcription (`faster-whisper` + `Qwen3.5-4B`)](https://github.com/E6nola/ai-agent-bridge-showcase/blob/main/case-studies/local-lecture-pipeline.md) | [![Case Study](https://img.shields.io/badge/Read-Case_Study-111111?style=flat-square)](https://github.com/E6nola/ai-agent-bridge-showcase/blob/main/case-studies/local-lecture-pipeline.md) | Local LLM &amp; Pipelines |
+
+</details>
 
 #### BIO
 
