@@ -45,6 +45,11 @@
 - I build **interactive information systems**, SQL and ERP simulators, **PHP 8 MVC applications**, **Rust native tools**, and **Python automation pipelines**.
 - Explore the full interactive portfolio, live case studies, and downloadable CV directly at **[e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)**.
 
+#### AI SYSTEMS & AUTOMATION
+- **[Local Multi-Agent AI Workspace Showcase](https://github.com/E6nola/ai-agent-bridge-showcase)** — Single-source rule compiler and OS junction sync linking `49` shared skills across `9` desktop coding agents (`9/9` parity pass, zero duplicate files).
+- **Rule, Model & Security Audits** — Pre-publish PII/secret checks, live SQLite state reconciliation, and scoped permissions so agents stay predictable and verifiable.
+- **Offline Local AI Pipelines** — Lecture transcription running `faster-whisper` (CUDA) + `Qwen3.5-4B` locally on a 4 GB VRAM GPU, keeping deterministic routing outside the LLM.
+
 #### BIO
 
 - I study **S1 Information Systems** at **Fakultas Teknologi Cerdas (FTC), Universitas Dian Nuswantoro (UDINUS), Semarang**.
