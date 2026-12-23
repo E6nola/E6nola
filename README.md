@@ -46,7 +46,7 @@
 - Explore the full interactive portfolio, live case studies, and downloadable CV directly at **[e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)**.
 
 <details>
-<summary><strong>What I Do Â· AI Systems &amp; Automation</strong></summary>
+<summary><strong>What I Do</strong></summary>
 <br>
 
 | No | System / Case Study | Repository | Focus |
