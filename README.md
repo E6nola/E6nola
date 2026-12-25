@@ -57,6 +57,7 @@
 | 04 | [Native Launcher (Switch 2 HOME UI for native PC ports, Rust + WebView2)](https://github.com/E6nola/native-launcher) | [![Repo](https://img.shields.io/badge/GitHub-Release-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/native-launcher) | Desktop Launcher |
 | 05 | [Local Audio Transcriber (offline faster-whisper + local .gguf cleanup)](https://github.com/E6nola/local-audio-transcriber) | [![Repo](https://img.shields.io/badge/GitHub-Tool-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/local-audio-transcriber) | Offline STT &amp; LLM |
 | 06 | [.Rec. (minimalist Windows window audio &amp; video recorder, Tauri + Rust)](https://github.com/E6nola/meetrec) | [![Repo](https://img.shields.io/badge/GitHub-Release-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/meetrec) | Desktop Recorder |
+| 07 | [Feynman (explains complex topics in plain language without dropping technical terms)](https://github.com/E6nola/feynman) | [![Repo](https://img.shields.io/badge/GitHub-Skill-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/feynman) | Explanation Skill |
 
 </details>
 
