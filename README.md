@@ -35,14 +35,15 @@
 
 | No | Project | Focus |
 |----|---------|-------|
-| 01 | [Agent Bridge](https://github.com/E6nola/ai-agent-bridge-showcase) — shared rules &amp; 50 skills across 9 desktop agents | Rule Sync &amp; OS Junctions |
-| 02 | [Auto-Skill Router](https://github.com/E6nola/auto-skill-router) — auto-picks the right `SKILL.md` without tagging it | Auto-Trigger CLI |
-| 03 | [Skillmaker](https://github.com/E6nola/skillmaker) — grills rough ideas into clean `SKILL.md` specs | Interview-First Design |
-| 04 | [Native Launcher](https://github.com/E6nola/native-launcher) — Switch 2 HOME UI for native PC ports, Rust + WebView2 | Desktop Launcher |
+| 01 | [Longshot 4GB Tune](https://github.com/E6nola/longshot-oot-4gb-tune) — 4 GB VRAM tuning guide, 10-run Kokiri benchmarks, log parser &amp; ThinLTO helper for MagicBeanDev's Longshot | Performance Tuning |
+| 02 | [Sift](https://github.com/E6nola/sift) — offline Rust CLI/TUI folder organizer with adaptive subclustering, deep content inspection, OCR, and instant undo | File Organizer |
+| 03 | [Feynman](https://github.com/E6nola/feynman) — explains complex topics in plain language without dropping technical terms | Explanation Skill |
+| 04 | [.Rec.](https://github.com/E6nola/meetrec) — minimalist Windows window audio &amp; video recorder, Tauri + Rust | Desktop Recorder |
 | 05 | [Local Audio Transcriber](https://github.com/E6nola/local-audio-transcriber) — offline faster-whisper + local .gguf cleanup | Offline STT &amp; LLM |
-| 06 | [.Rec.](https://github.com/E6nola/meetrec) — minimalist Windows window audio &amp; video recorder, Tauri + Rust | Desktop Recorder |
-| 07 | [Feynman](https://github.com/E6nola/feynman) — explains complex topics in plain language without dropping technical terms | Explanation Skill |
-| 08 | [Sift](https://github.com/E6nola/sift) — offline Rust CLI/TUI folder organizer with adaptive subclustering, deep content inspection, OCR, and instant undo | File Organizer |
+| 06 | [Native Launcher](https://github.com/E6nola/native-launcher) — Switch 2 HOME UI for native PC ports, Rust + WebView2 | Desktop Launcher |
+| 07 | [Skillmaker](https://github.com/E6nola/skillmaker) — grills rough ideas into clean `SKILL.md` specs | Interview-First Design |
+| 08 | [Auto-Skill Router](https://github.com/E6nola/auto-skill-router) — auto-picks the right `SKILL.md` without tagging it | Auto-Trigger CLI |
+| 09 | [Agent Bridge](https://github.com/E6nola/ai-agent-bridge-showcase) — shared rules &amp; 50 skills across 9 desktop agents | Rule Sync &amp; OS Junctions |
 
 </details>
 
