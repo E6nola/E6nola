@@ -5,8 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="https://e6nola.github.io/portfolio/"><strong>Live Portfolio (e6nola.github.io/portfolio)</strong></a>
-  &nbsp;&middot;&nbsp;
   <a href="https://e6nola.github.io/portfolio/#work">Case Studies</a>
   &nbsp;&middot;&nbsp;
   <a href="https://e6nola.github.io/portfolio/gallery/">Live Gallery</a>
@@ -18,21 +16,11 @@
   <img src="https://komarev.com/ghpvc/?username=E6nola&color=2563A6&style=flat-square" alt="Profile Views"/>
   <a href="https://github.com/E6nola?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/E6nola?color=108371&logo=github&style=flat-square"></a>
   <a href="https://github.com/E6nola/E6nola"><img alt="Profile update" src="https://img.shields.io/github/last-commit/E6nola/E6nola?color=7653A6&label=Profile%20update&style=flat-square"></a>
-  <a href="https://e6nola.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Live_Site-111111?style=flat-square&logo=googlechrome&logoColor=white"></a>
 </p>
 
 <h3 align="center">
   Information Systems Undergraduate<br>Data Analytics, Systems Analysis &amp; Web Engineering
 </h3>
-
-<p align="center">
-  <a href="https://e6nola.github.io/portfolio/"><img alt="Live Portfolio" src="https://img.shields.io/badge/-e6nola.github.io%2Fportfolio-111111?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/muhammad-sultan-hafidz-herawan/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/E6nola"><img alt="GitHub" src="https://img.shields.io/badge/-@E6nola-181717?style=flat-square&logo=GitHub&logoColor=white"></a>
-  <a href="https://www.instagram.com/_sultan.hafidz_"><img alt="Instagram" src="https://img.shields.io/badge/-@__sultan.hafidz__-E4405F?style=flat-square&logo=Instagram&logoColor=white"></a>
-  <a href="mailto:sultan.hafidz@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white"></a>
-  <a href="https://e6nola.github.io/portfolio/about/"><img alt="UDINUS" src="https://img.shields.io/badge/-UDINUS%20Semarang%20(S1%20SI%20--%20FTC)-0D47A1?style=flat-square"></a>
-</p>
 
 <table align="right">
   <tr><td><img src="assets/globe.svg" width="20" alt="Languages"> <b>Languages</b></td></tr>
@@ -41,23 +29,20 @@
   <tr><td><img src="assets/flag-jv.svg" height="14" alt="JV"> Javanese &middot; Native</td></tr>
 </table>
 
-#### NOW
-- Building **ERP, SQL, and accounting simulators**, **PHP 8 web apps**, **Rust desktop tools**, and **Python scripts** that actually get used.
-- Full portfolio, case studies, and CV are live at **[e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)**.
-
 <details>
-<summary><strong>What I Do</strong></summary>
+<summary><strong>What I Do Recently</strong></summary>
 <br>
 
-| No | System / Case Study | Repository | Focus |
-|----|---------------------|------------|-------|
-| 01 | [Agent Bridge (shared rules &amp; 50 skills across 9 desktop agents)](https://github.com/E6nola/ai-agent-bridge-showcase) | [![Repo](https://img.shields.io/badge/GitHub-Showcase-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/ai-agent-bridge-showcase) | Rule Sync &amp; OS Junctions |
-| 02 | [Auto-Skill Router (auto-picks the right `SKILL.md` without tagging it)](https://github.com/E6nola/auto-skill-router) | [![Repo](https://img.shields.io/badge/GitHub-Toolkit-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/auto-skill-router) | Auto-Trigger CLI |
-| 03 | [Skillmaker (grills rough ideas into clean `SKILL.md` specs)](https://github.com/E6nola/skillmaker) | [![Repo](https://img.shields.io/badge/GitHub-Skill-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/skillmaker) | Interview-First Design |
-| 04 | [Native Launcher (Switch 2 HOME UI for native PC ports, Rust + WebView2)](https://github.com/E6nola/native-launcher) | [![Repo](https://img.shields.io/badge/GitHub-Release-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/native-launcher) | Desktop Launcher |
-| 05 | [Local Audio Transcriber (offline faster-whisper + local .gguf cleanup)](https://github.com/E6nola/local-audio-transcriber) | [![Repo](https://img.shields.io/badge/GitHub-Tool-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/local-audio-transcriber) | Offline STT &amp; LLM |
-| 06 | [.Rec. (minimalist Windows window audio &amp; video recorder, Tauri + Rust)](https://github.com/E6nola/meetrec) | [![Repo](https://img.shields.io/badge/GitHub-Release-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/meetrec) | Desktop Recorder |
-| 07 | [Feynman (explains complex topics in plain language without dropping technical terms)](https://github.com/E6nola/feynman) | [![Repo](https://img.shields.io/badge/GitHub-Skill-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/E6nola/feynman) | Explanation Skill |
+| No | Project | Focus |
+|----|---------|-------|
+| 01 | [Agent Bridge](https://github.com/E6nola/ai-agent-bridge-showcase) — shared rules &amp; 50 skills across 9 desktop agents | Rule Sync &amp; OS Junctions |
+| 02 | [Auto-Skill Router](https://github.com/E6nola/auto-skill-router) — auto-picks the right `SKILL.md` without tagging it | Auto-Trigger CLI |
+| 03 | [Skillmaker](https://github.com/E6nola/skillmaker) — grills rough ideas into clean `SKILL.md` specs | Interview-First Design |
+| 04 | [Native Launcher](https://github.com/E6nola/native-launcher) — Switch 2 HOME UI for native PC ports, Rust + WebView2 | Desktop Launcher |
+| 05 | [Local Audio Transcriber](https://github.com/E6nola/local-audio-transcriber) — offline faster-whisper + local .gguf cleanup | Offline STT &amp; LLM |
+| 06 | [.Rec.](https://github.com/E6nola/meetrec) — minimalist Windows window audio &amp; video recorder, Tauri + Rust | Desktop Recorder |
+| 07 | [Feynman](https://github.com/E6nola/feynman) — explains complex topics in plain language without dropping technical terms | Explanation Skill |
+| 08 | [Sift](https://github.com/E6nola/sift) — offline Rust CLI/TUI folder organizer with adaptive subclustering, deep content inspection, OCR, and instant undo | File Organizer |
 
 </details>
 
@@ -68,11 +53,9 @@
 - I like turning messy spreadsheets into working **ERP, accounting, and BI tools**. One retail analysis project audited `541,909` rows across 38 markets.
 - I study IT governance and security through <img src="https://img.shields.io/badge/ISO%2FIEC_27001-6D28D9?style=flat-square" alt="ISO 27001"/> and <img src="https://img.shields.io/badge/ITIL_v4_%26_ITSM-0F766E?style=flat-square" alt="ITIL v4"/>
 - Open for **Kerja Praktik (Feb-Mar 2027)** and internships in Information Systems, Data/BI, Web Dev, IT Audit, or QA.
-- Ask me about <img src="https://img.shields.io/badge/Python_%26_SQL-D97706?style=flat-square" alt="Python & SQL"/> <img src="https://img.shields.io/badge/PHP_8_MVC-777BB4?style=flat-square" alt="PHP 8 MVC"/> <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/> and <img src="https://img.shields.io/badge/BPMN_%2F_UML_%2F_DFD-374151?style=flat-square" alt="BPMN UML DFD"/>
-- Reach me: <a href="mailto:sultan.hafidz@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white"></a>
+- Ask me about <img src="https://img.shields.io/badge/BPMN_%2F_UML_%2F_DFD-374151?style=flat-square" alt="BPMN UML DFD"/>
 
 <p align="center">
-  <a href="https://github.com/E6nola?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/-Repositories-000000?style=flat-square&logo=GitHub&logoColor=white"></a>
   <a href="https://github.com/E6nola/rfm-customer-segmentation-studio"><img alt="Python" src="https://img.shields.io/badge/Python-FFD43B?style=flat-square&logo=python&logoColor=darkgreen"></a>
   <a href="https://github.com/E6nola/rfm-customer-segmentation-studio"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-2C2D72?style=flat-square&logo=pandas&logoColor=white"></a>
   <a href="https://github.com/E6nola/rfm-customer-segmentation-studio"><img alt="NumPy" src="https://img.shields.io/badge/NumPy-777BB4?style=flat-square&logo=numpy&logoColor=white"></a>
@@ -85,8 +68,8 @@
   <a href="https://github.com/E6nola/landing-page-produk-mouse"><img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"></a>
   <a href="https://github.com/E6nola/Dirustverse"><img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"></a>
   <a href="https://github.com/E6nola/Dirustverse"><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"></a>
-  <a href="https://github.com/E6nola?tab=repositories"><img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"></a>
-  <a href="https://github.com/E6nola?tab=repositories"><img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"></a>
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white">
 </p>
 
 <details>
@@ -158,7 +141,6 @@
 <div align="center">
   <h3>Connect with me</h3>
   <p align="center">
-    <a href="https://e6nola.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-e6nola.github.io%2Fportfolio-111111?style=flat-square&logo=googlechrome&logoColor=white"></a>
     <a href="https://www.linkedin.com/in/muhammad-sultan-hafidz-herawan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Sultan_Herawan-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
     <a href="https://www.instagram.com/_sultan.hafidz_"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@__sultan.hafidz__-E4405F?style=flat-square&logo=instagram&logoColor=white"></a>
     <a href="mailto:sultan.hafidz@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-sultan.hafidz@gmail.com-c14438?style=flat-square&logo=gmail&logoColor=white"></a>
