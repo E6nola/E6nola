@@ -35,7 +35,7 @@
 
 | No | Project | Focus |
 |----|---------|-------|
-| 01 | [Longshot 4GB Tune](https://github.com/E6nola/longshot-oot-4gb-tune) — 4 GB VRAM tuning guide, 10-run Kokiri benchmarks, log parser &amp; ThinLTO helper for MagicBeanDev's Longshot | Performance Tuning |
+| 01 | [Longshot GTX 1650 Patches](https://github.com/E6nola/longshot-gtx1650-patches) — Vulkan renderer patches &amp; general/4 GB VRAM runtime configs for MagicBeanDev's Longshot v4.3.1 | Performance Tuning |
 | 02 | [Sift](https://github.com/E6nola/sift) — offline Rust CLI/TUI folder organizer with adaptive subclustering, deep content inspection, OCR, and instant undo | File Organizer |
 | 03 | [Feynman](https://github.com/E6nola/feynman) — explains complex topics in plain language without dropping technical terms | Explanation Skill |
 | 04 | [.Rec.](https://github.com/E6nola/meetrec) — minimalist Windows window audio &amp; video recorder, Tauri + Rust | Desktop Recorder |
